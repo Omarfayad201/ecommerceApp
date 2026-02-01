@@ -1,0 +1,13 @@
+
+.swiper img {
+  height: 300px;
+  width: 300px;
+  object-fit: cover;
+}
+@media all and (max-width : 575px) {
+  .swiper img{
+  height: 200px;
+  width: 200px;
+  object-fit: cover;
+  }
+}

@@ -1,0 +1,10 @@
+@media all and (max-width:575px) {
+    .cartItem-products h4 {
+        font-size: medium;
+        margin: 7px;
+    }
+    .countItem button {
+        padding: 5px;
+        margin: 5px 0px !important;
+    }
+}
